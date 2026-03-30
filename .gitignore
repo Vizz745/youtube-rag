@@ -1,0 +1,9 @@
+venv/
+venv311/
+data/chroma_db/
+data/chunks.json
+.env
+__pycache__/
+*.pyc
+.DS_Store
+.gradio/
